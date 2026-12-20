@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+id = "frameweave"
+version = "1.3.0"
+name = "Frameweave"
+tagline = "Arrange 3D objects as visual timing layers"
+maintainer = "Frameweave Project"
+type = "add-on"
+tags = ["Animation"]
+blender_version_min = "4.5.0"
+license = ["SPDX:GPL-3.0-or-later"]
+[permissions]
+files = "Import user-selected images, video and audio assets"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc", ".*", "*.zip"]
+
